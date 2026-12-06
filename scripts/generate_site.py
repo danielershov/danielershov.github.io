@@ -979,6 +979,7 @@ def make_site() -> None:
 
     - University of Liverpool
     - Markets & Waves
+    - Ofcom
 
     ## 2025
 

@@ -11,6 +11,7 @@ Selected seminars, workshops, and conference presentations.
 
 - University of Liverpool
 - Markets & Waves
+- Ofcom
 
 ## 2025
 
