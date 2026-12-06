@@ -520,7 +520,7 @@ def make_site() -> None:
       home: [HTML, RSS, JSON]
 
     params:
-      description: "Daniel Ershov is an Assistant Professor in the Marketing & Analytics group at the UCL School of Management."
+      description: "Daniel Ershov is an Associate Professor in the Marketing & Analytics group at the UCL School of Management."
       author: "Daniel Ershov"
       appearance:
         theme_day: custom
@@ -617,12 +617,12 @@ def make_site() -> None:
 
     write("data/profile.json", json.dumps({
         "name": "Daniel Ershov",
-        "title": "Assistant Professor (Lecturer)",
+        "title": "Associate Professor",
         "institution": "UCL School of Management",
         "email": "d.ershov@ucl.ac.uk",
         "location": "London, United Kingdom",
         "orcid": "0000-0001-7989-2571",
-        "intro": "Daniel Ershov is a quantitative marketing and empirical industrial organization researcher studying how digital technologies change competition, regulation, and market outcomes. He is an Assistant Professor in the Marketing & Analytics group at the UCL School of Management. His articles have appeared in the Journal of Political Economy, Marketing Science, American Economic Journal: Microeconomics, RAND Journal of Economics, The Economic Journal, International Journal of Industrial Organization, and Oxford Review of Economic Policy.",
+        "intro": "Daniel Ershov is a quantitative marketing and empirical industrial organization researcher studying how digital technologies change competition, regulation, and market outcomes. He is an Associate Professor in the Marketing & Analytics group at the UCL School of Management. His articles have appeared in the Journal of Political Economy, Marketing Science, American Economic Journal: Microeconomics, RAND Journal of Economics, The Economic Journal, International Journal of Industrial Organization, and Oxford Review of Economic Policy.",
         "links": [
             {"name": "Email", "url": "mailto:d.ershov@ucl.ac.uk"},
             {"name": "CV", "url": "files/DErshov_CV_SES_2026.pdf"},
@@ -789,7 +789,7 @@ def make_site() -> None:
       - /cv/
     ---
 
-    Daniel Ershov is an Assistant Professor in the Marketing & Analytics group at the UCL School of Management. He is also a CEPR Research Affiliate, CESifo Research Network Affiliate, Associate Researcher at the Toulouse School of Economics, affiliated researcher at ANITI, and Research Associate at CRESSE.
+    Daniel Ershov is an Associate Professor in the Marketing & Analytics group at the UCL School of Management. He is also a CEPR Research Affiliate, CESifo Research Network Affiliate, Associate Researcher at the Toulouse School of Economics, affiliated researcher at ANITI, and Research Associate at CRESSE.
 
     His research is in quantitative marketing and empirical industrial organization. He studies firm competition, market regulation, online markets, algorithmic pricing, influencer marketing, and digitization. His articles have appeared in the Journal of Political Economy, Marketing Science, American Economic Journal: Microeconomics, RAND Journal of Economics, The Economic Journal, International Journal of Industrial Organization, and Oxford Review of Economic Policy.
 
@@ -797,7 +797,7 @@ def make_site() -> None:
 
     ## Current Positions and Affiliations
 
-    - Assistant Professor (Lecturer), UCL School of Management, 2022-present
+    - Associate Professor, UCL School of Management, October 2026-present
     - Associate Researcher, Toulouse School of Economics, 2022-present
     - Research Affiliate, CEPR, 2021-present
     - Research Affiliate, CESifo, 2019-present
@@ -806,7 +806,8 @@ def make_site() -> None:
 
     ## Employment History
 
-    - Assistant Professor (Lecturer), UCL School of Management, July 2022-present
+    - Associate Professor, UCL School of Management, October 2026-present
+    - Assistant Professor (Lecturer), UCL School of Management, July 2022-September 2026
     - Visiting Lecturer, Imperial College Business School, January 2022-July 2022
     - Assistant Professor (Junior Chair), Toulouse School of Economics, 2017-2022
     - Economist, Government of Canada, 2009-2012
@@ -858,9 +859,7 @@ def make_site() -> None:
 
     ## C.V.
 
-    [Download the current C.V.]({{< staticrel "files/DErshov_CV_SES_2026.pdf" >}})
-
-    Current PDF: June 2026.
+    [Download C.V.]({{< staticrel "files/DErshov_CV_SES_2026.pdf" >}})
     """)
 
     write("content/teaching/_index.md", """
@@ -1135,7 +1134,9 @@ def make_site() -> None:
 
     files_dir = SITE / "static" / "files"
     files_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(SOURCE / "DErshov_CV_SES_2026.pdf", files_dir / "DErshov_CV_SES_2026.pdf")
+    cv_path = files_dir / "DErshov_CV_SES_2026.pdf"
+    if not cv_path.exists():
+        shutil.copy2(SOURCE / "DErshov_CV_SES_2026.pdf", cv_path)
 
     logo_dir = SITE / "static" / "images"
     logo_dir.mkdir(parents=True, exist_ok=True)

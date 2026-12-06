@@ -5,7 +5,7 @@ aliases:
   - /cv/
 ---
 
-Daniel Ershov is an Assistant Professor in the Marketing & Analytics group at the UCL School of Management. He is also a CEPR Research Affiliate, CESifo Research Network Affiliate, Associate Researcher at the Toulouse School of Economics, affiliated researcher at ANITI, and Research Associate at CRESSE.
+Daniel Ershov is an Associate Professor in the Marketing & Analytics group at the UCL School of Management. He is also a CEPR Research Affiliate, CESifo Research Network Affiliate, Associate Researcher at the Toulouse School of Economics, affiliated researcher at ANITI, and Research Associate at CRESSE.
 
 His research is in quantitative marketing and empirical industrial organization. He studies firm competition, market regulation, online markets, algorithmic pricing, influencer marketing, and digitization. His articles have appeared in the Journal of Political Economy, Marketing Science, American Economic Journal: Microeconomics, RAND Journal of Economics, The Economic Journal, International Journal of Industrial Organization, and Oxford Review of Economic Policy.
 
@@ -13,7 +13,7 @@ Daniel received his Ph.D. in Economics from the University of Toronto, where his
 
 ## Current Positions and Affiliations
 
-- Assistant Professor (Lecturer), UCL School of Management, 2022-present
+- Associate Professor, UCL School of Management, October 2026-present
 - Associate Researcher, Toulouse School of Economics, 2022-present
 - Research Affiliate, CEPR, 2021-present
 - Research Affiliate, CESifo, 2019-present
@@ -22,7 +22,8 @@ Daniel received his Ph.D. in Economics from the University of Toronto, where his
 
 ## Employment History
 
-- Assistant Professor (Lecturer), UCL School of Management, July 2022-present
+- Associate Professor, UCL School of Management, October 2026-present
+- Assistant Professor (Lecturer), UCL School of Management, July 2022-September 2026
 - Visiting Lecturer, Imperial College Business School, January 2022-July 2022
 - Assistant Professor (Junior Chair), Toulouse School of Economics, 2017-2022
 - Economist, Government of Canada, 2009-2012
@@ -74,6 +75,4 @@ Econometrica; Review of Economic Studies; American Economic Review; Journal of P
 
 ## C.V.
 
-[Download the current C.V.]({{< staticrel "files/DErshov_CV_SES_2026.pdf" >}})
-
-Current PDF: June 2026.
+[Download C.V.]({{< staticrel "files/DErshov_CV_SES_2026.pdf" >}})

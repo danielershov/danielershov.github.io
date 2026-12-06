@@ -12,7 +12,7 @@ outputs:
   home: [HTML, RSS, JSON]
 
 params:
-  description: "Daniel Ershov is an Assistant Professor in the Marketing & Analytics group at the UCL School of Management."
+  description: "Daniel Ershov is an Associate Professor in the Marketing & Analytics group at the UCL School of Management."
   author: "Daniel Ershov"
   appearance:
     theme_day: custom
